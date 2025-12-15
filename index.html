@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Upscaling Gambar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Upscale Gambar Anda</h1>
+  </header>
+
+  <main>
+    <section id="upload-section">
+      <h2>Unggah Gambar untuk Di-upscale</h2>
+      <form action="#" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <button type="submit">Unggah Gambar</button>
+      </form>
+    </section>
+
+    <section id="result-section" style="display:none;">
+      <h2>Hasil Upscaling</h2>
+      <img id="result-image" src="" alt="Hasil Upscaling">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Website Upscaling Gambar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
